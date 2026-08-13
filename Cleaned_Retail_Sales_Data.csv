@@ -1,0 +1,26 @@
+Order_ID,Order_Date,Customer_ID,Gender,Region,Category,Sub_Category,Product_Name,Quantity,Unit_Price,Discount_Pct,Payment_Method,Total_Sales
+ORD1001,2024-01-15,CUST101,Female,South,Electronics,Smartphones,iPhone 15 Pro,1,999,0.05,Credit Card,949.05
+ORD1002,2024-01-16,CUST102,Male,North,Electronics,Laptops,MacBook Air M2,1,1199,0.1,UPI,1079.1
+ORD1003,2024-01-18,CUST103,Female,West,Furniture,Chairs,Ergonomic Office Chair,2,150,0.0,Debit Card,300.0
+ORD1004,2024-01-20,CUST104,Male,East,Clothing,Apparel,Men Cotton Shirt,3,35,0.15,Cash on Delivery,89.25
+ORD1005,2024-01-22,CUST105,Female,South,Electronics,Headphones,Sony WH-1000XM5,1,399,0.0,Credit Card,399.0
+ORD1006,2024-01-25,CUST106,Male,North,Furniture,Tables,Standing Desk,1,450,0.2,UPI,360.0
+ORD1007,2024-01-28,CUST107,Female,West,Clothing,Apparel,Women Denim Jacket,1,65,0.05,Credit Card,61.75
+ORD1008,2024-02-02,CUST108,Male,South,Electronics,Smartwatches,Apple Watch Series 9,1,399,0.1,UPI,359.1
+ORD1009,2024-02-05,CUST109,Female,East,Electronics,Smartphones,Samsung Galaxy S24,1,899,0.05,Credit Card,854.05
+ORD1010,2024-02-08,CUST110,Male,North,Furniture,Bookshelves,5-Tier Bookcase,1,120,0.0,Debit Card,120.0
+ORD1011,2024-02-12,CUST101,Female,South,Electronics,Accessories,Anker Power Bank,2,45,0.0,Credit Card,90.0
+ORD1012,2024-02-15,CUST111,Male,West,Clothing,Footwear,Running Shoes,1,110,0.1,UPI,99.0
+ORD1013,2024-02-18,CUST112,Female,North,Electronics,Laptops,Dell XPS 13,1,1299,0.15,Credit Card,1104.15
+ORD1014,2024-02-22,CUST113,Male,East,Furniture,Chairs,Gaming Chair,1,250,0.05,Debit Card,237.5
+ORD1015,2024-02-25,CUST114,Female,South,Clothing,Apparel,Summer Dress,2,40,0.1,Cash on Delivery,72.0
+ORD1016,2024-03-01,CUST115,Male,West,Electronics,Headphones,AirPods Pro 2,1,249,0.0,UPI,249.0
+ORD1017,2024-03-04,CUST102,Male,North,Electronics,Accessories,Wireless Mouse,2,25,0.0,UPI,50.0
+ORD1018,2024-03-08,CUST116,Female,East,Furniture,Tables,Dining Table,1,600,0.1,Credit Card,540.0
+ORD1019,2024-03-12,CUST117,Male,South,Clothing,Footwear,Leather Boots,1,140,0.15,Debit Card,119.0
+ORD1020,2024-03-15,CUST118,Female,West,Electronics,Smartphones,Google Pixel 8,1,699,0.05,Credit Card,664.05
+ORD1021,2024-03-19,CUST119,Male,North,Clothing,Apparel,Men Hooded Sweatshirt,2,45,0.1,Cash on Delivery,81.0
+ORD1022,2024-03-22,CUST120,Female,East,Electronics,Smartwatches,Fitbit Charge 6,1,150,0.0,UPI,150.0
+ORD1023,2024-03-26,CUST105,Female,South,Electronics,Accessories,USB-C Hub,3,30,0.05,Credit Card,85.5
+ORD1024,2024-03-29,CUST121,Male,West,Furniture,Chairs,Ergonomic Office Chair,1,150,0.1,Debit Card,135.0
+ORD1025,2024-04-02,CUST122,Female,North,Electronics,Laptops,Lenovo ThinkPad,1,1050,0.1,Credit Card,945.0
